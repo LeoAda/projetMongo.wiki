@@ -24,6 +24,8 @@
 
 ## Lyon
 ### API
+[url_api_lyon](https://download.data.grandlyon.com/ws/rdata/jcd_jcdecaux.jcdvelov/all.json?maxfeatures=-1&start=1)
+[home_page_api_lyon](https://data.grandlyon.com/jeux-de-donnees/stations-velo-v-metropole-lyon-disponibilites-temps-reel/api)
 ### Format des données
 
 ## Rennes
