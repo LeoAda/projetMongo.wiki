@@ -1,1 +1,1 @@
-# Documentationb du fonctionnement du programme
+# Documentation du fonctionnement du programme
