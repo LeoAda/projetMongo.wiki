@@ -5,6 +5,8 @@
 
 [home_page_api_lille](https://opendata.lillemetropole.fr/explore/dataset/vlille-realtime/api/?disjunctive.libelle&disjunctive.nom)
 ### Format des données)
+* **etat** : "OUT_OF_SERVICE" / "HORS_SERVICE" / "EN SERVICE"
+* **etatconnexion** : "CONNECTED" / "DISCONNECTED"
 
 ## Paris
 ### API
